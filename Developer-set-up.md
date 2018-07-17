@@ -17,7 +17,7 @@ To contribute, the workflow is as follows:
 
 * Fork repository _(If you are part of one of the KZen team, just clone the original repository)_.
 * Create topic branch: `git checkout -b [TOPIC_NAME]`
-* Compile: `cargo build` and **make sure to assign all compiler errors and warning(s)**.
+* Compile: `cargo build` and **make sure to assign all compiler errors and warning(s)**. (If you have an error related to a remote git repository specified in Cargo.toml, you should run `cargo update`).
 * Test: `cargo test` and **make sure to assign all compiler errors and warning(s)**.
 * Run Cargo fmt on your repository: `cargo fmt --all -- --check` and **make sure to fix all suggestion(s)**.
 * Commit patches: `git commit -m "This is my change"`
