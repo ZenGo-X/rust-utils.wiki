@@ -1,6 +1,28 @@
-## Prerequisites
+Prerequisites
+----------------
+
 * Install [Rust](https://www.rust-lang.org/en-US/install.html).
 * Install [Nightly Rust](https://doc.rust-lang.org/1.5.0/book/nightly-rust.html).
 * Install [IntelliJ community edition](https://www.jetbrains.com/idea/download/#section=mac).
 * Install [IntelliJ Rust](https://intellij-rust.github.io/).
 * Set-up IntelliJ to use nightly, see Install instruction "Setting up nightly builds" [here](https://intellij-rust.github.io/).
+* Install cargo fmt: `rustup component add rustfmt-preview`
+
+Contributor Workflow
+----------------
+
+The codebase is maintained using the "contributor workflow" where everyone contributes patch proposals using "pull requests". This facilitates social contribution, easy testing and peer review.
+
+To contribute, the workflow is as follows:
+
+* Fork repository _(If you are part of one of the KZen team, just clone the original repository)_.
+* Create topic branch: `git checkout -b [TOPIC_NAME]`
+* Compile: `cargo build` and **make sure to assign all compiler errors and warning(s)**.
+* Test: `cargo test` and **make sure to assign all compiler errors and warning(s)**.
+* Run Cargo fmt on your repository: `cargo fmt --all -- --check` and **make sure to fix all suggestion(s)**.
+* Commit patches: `git commit -m "This is my change"`
+* Push changes to your fork: `git push`
+* Create pull request: see [here](https://help.github.com/articles/creating-a-pull-request/).
+* Document your pull request appropriately
+* Assign your pull request to yourself
+* Add reviewer(s)
