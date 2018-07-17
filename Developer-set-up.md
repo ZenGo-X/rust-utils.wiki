@@ -6,7 +6,7 @@ Prerequisites
 * Install [IntelliJ community edition](https://www.jetbrains.com/idea/download/#section=mac).
 * Install [IntelliJ Rust](https://intellij-rust.github.io/).
 * Set-up IntelliJ to use nightly, see Install instruction "Setting up nightly builds" [here](https://intellij-rust.github.io/).
-* Install cargo fmt: `rustup component add rustfmt-preview`
+* Install [Cargo fmt](https://github.com/rust-lang-nursery/rustfmt).
 
 Contributor Workflow
 ----------------
