@@ -7,6 +7,8 @@ Prerequisites
 * Install [IntelliJ Rust](https://intellij-rust.github.io/).
 * Set-up IntelliJ to use nightly, see Install instruction "Setting up nightly builds" [here](https://intellij-rust.github.io/).
 * Install [Cargo fmt](https://github.com/rust-lang-nursery/rustfmt).
+* Install GCC (check depending on your OS): E.g. `sudo yum install gcc`.
+* Install lib GMP (check depending on your OS): E.g. `sudo yum install gmp-devel`.
 
 Contributor Workflow
 ----------------
