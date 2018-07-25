@@ -1,6 +1,6 @@
 Prerequisites
 ----------------
-
+_For EC2 instance, please see next section._
 * Install [Rust](https://www.rust-lang.org/en-US/install.html).
 * Install [Nightly Rust](https://doc.rust-lang.org/1.5.0/book/nightly-rust.html).
 * Install [IntelliJ community edition](https://www.jetbrains.com/idea/download/#section=mac).
@@ -9,6 +9,16 @@ Prerequisites
 * Install [Cargo fmt](https://github.com/rust-lang-nursery/rustfmt).
 * Install GCC (check depending on your OS): E.g. `sudo yum install gcc`.
 * Install lib GMP (check depending on your OS): E.g. `sudo yum install gmp-devel`.
+
+EC2 Instance
+----------------
+```bash
+sudo yum install git
+curl https://sh.rustup.rs -sSf | sh
+curl -s https://static.rust-lang.org/rustup.sh | sh -s -- --channel=nightly
+sudo yum install gcc
+sudo yum install gmp-devel
+```
 
 Contributor Workflow
 ----------------
