@@ -1,5 +1,4 @@
-Prerequisites
-----------------
+# Prerequisites
 _For EC2 instance, please see next section._
 * Install [Rust](https://www.rust-lang.org/en-US/install.html).
 * Install [Nightly Rust](https://doc.rust-lang.org/1.5.0/book/nightly-rust.html) - **don't install multirust**.
@@ -10,8 +9,7 @@ _For EC2 instance, please see next section._
 * Install GCC (check depending on your OS): E.g. `sudo yum install gcc`.
 * Install lib GMP (check depending on your OS): E.g. `sudo yum install gmp-devel`.
 
-EC2 Instance
-----------------
+# EC2 Instance
 ```bash
 sudo yum install git
 curl https://sh.rustup.rs -sSf | sh
@@ -20,8 +18,7 @@ sudo yum install gcc
 sudo yum install gmp-devel
 ```
 
-Contributor Workflow
-----------------
+# Contributor Workflow
 
 The codebase is maintained using the "contributor workflow" where everyone contributes patch proposals using "pull requests". This facilitates social contribution, easy testing and peer review.
 
