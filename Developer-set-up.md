@@ -4,7 +4,6 @@ _For EC2 instance, please see next section._
 * Install [Nightly Rust](https://doc.rust-lang.org/1.5.0/book/nightly-rust.html) - **don't install multirust**.
 * Install GCC (check depending on your OS): E.g. `sudo yum install gcc`.
 * Install lib GMP (check depending on your OS): E.g. `sudo yum install gmp-devel`.
-
 * Install [IntelliJ community edition](https://www.jetbrains.com/idea/download/#section=mac).
 * Install [IntelliJ Rust](https://intellij-rust.github.io/).
 * Set-up IntelliJ to use nightly, see Install instruction "Setting up nightly builds" [here](https://intellij-rust.github.io/).
